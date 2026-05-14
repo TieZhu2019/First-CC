@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(dotnet --version)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('pomodoro.pyw', encoding='utf-8'\\).read\\(\\)\\); print\\('syntax OK'\\)\")",
+      "Bash(git --version)",
+      "Bash(winget --version)",
+      "Bash(git config *)",
+      "Bash(ssh -T git@github.com)",
+      "Bash(ssh-keygen *)",
+      "Bash(ssh *)",
+      "Bash(curl *)",
+      "Bash(git credential-manager *)",
+      "Bash(git init *)",
+      "Bash(gh auth *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(winget install *)",
+      "Read(//c/Program Files/GitHub CLI/**)",
+      "Read(//c/Program Files \\(x86\\)/GitHub CLI/**)",
+      "Bash(where gh *)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/GitHub CLI\")",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(env)",
+      "Bash(GIT_TRACE=1 GIT_CURL_VERBOSE=1 git push -u origin master)",
+      "Bash(git *)",
+      "Bash(GIT_TRACE=1 git push -u origin master)",
+      "Bash(base64 -w0 .gitignore)",
+      "Bash(base64 -w0 pomodoro.bat)",
+      "Bash(python upload_to_github.py)",
+      "Bash(reg query *)"
+    ]
+  }
+}
